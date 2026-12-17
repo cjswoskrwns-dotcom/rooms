@@ -4,6 +4,9 @@
  "short_name": "설교작업실",
  "start_url": "./",
  "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#304888",
  "icons": [
   {
    "src": "icon-192.png",
