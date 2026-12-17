@@ -4,6 +4,9 @@
  "short_name": "주석작업실",
  "start_url": "./",
  "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#482868",
  "icons": [
   {
    "src": "icon-192.png",
