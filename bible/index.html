@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>성경 역본 비교</title>
+<meta name="apple-mobile-web-app-title" content="역본비교"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#136f73">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png"><link rel="icon" type="image/png" sizes="192x192" href="icon-192.png"><link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+<link rel="manifest" href="manifest.json">
+<style>html,body{margin:0;height:100%;background:#faf9f5}iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}</style>
+</head><body><iframe id="room" title="성경 역본 비교" allow="clipboard-write; fullscreen"></iframe><script>(function () {
+  var ROOM = 'bible', BASE = 'https://script.google.com/macros/s/AKfycbyeYTffoM82Ywk-dXJgGpRkab2n7KlXTY0rVHkQ_HqNrqWO2gnbjJWyX2IXFz5iA7H9/exec?p=bible', KEY = 'entry.k.' + ROOM, PREFS_KEY = 'entry.prefs.' + ROOM, f = document.getElementById('room');
+  var here = new URL(location.href), k = here.searchParams.get('k');
+  try { if (k) localStorage.setItem(KEY, k); else k = localStorage.getItem(KEY); } catch (e) {}
+  f.src = BASE + (k ? (BASE.indexOf('?') < 0 ? '?' : '&') + 'k=' + encodeURIComponent(k) : '');
+  function sendPrefs(win) {
+    try {
+      var raw = localStorage.getItem(PREFS_KEY);
+      if (raw && win) win.postMessage({ jarvisEntry: 1, room: ROOM, type: 'bible_init_prefs', prefs: JSON.parse(raw) }, '*');
+    } catch (er) {}
+  }
+  window.addEventListener('message', function (e) {
+    if (!/^https:\/\/[a-z0-9-]+-script\.googleusercontent\.com$/.test(e.origin)) return;
+    try { var w = e.source; for (var i = 0; i < 4 && w && w !== f.contentWindow; i++) w = w.parent; if (w !== f.contentWindow) return; } catch (er) { return; }
+    var d = e.data; if (!d || d.jarvisEntry !== 1 || d.room !== ROOM) return;
+    if (d.type === 'bible_prefs' && d.prefs) {
+      try { localStorage.setItem(PREFS_KEY, JSON.stringify(d.prefs)); } catch (er) {}
+      return;
+    }
+    if (d.type === 'bible_ready') {
+      sendPrefs(e.source);
+      return;
+    }
+    try { if (d.k) localStorage.setItem(KEY, d.k); else localStorage.removeItem(KEY); } catch (er) {}
+    var u = new URL(location.href); if (d.k) u.searchParams.set('k', d.k); else u.searchParams.delete('k');
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+    if (!d.k && d.reload) location.reload();
+  });
+})();</script></body></html>
