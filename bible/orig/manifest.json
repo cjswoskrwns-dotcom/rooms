@@ -813,5 +813,37 @@
       "bytes": 601029,
       "gz_bytes": 125109
     }
+  },
+  "occ": {
+    "version": 1,
+    "dir": "occ",
+    "bucket_size": 200,
+    "ext_threshold": 5800,
+    "heavy_threshold": 1000,
+    "heavy": [
+      "G0846",
+      "G1063",
+      "G1161",
+      "G1510",
+      "G1519",
+      "G1722",
+      "G2316",
+      "G2532",
+      "G3004G",
+      "G3165",
+      "G3361",
+      "G3588",
+      "G3739",
+      "G3756",
+      "G3778",
+      "G3956",
+      "G4771"
+    ],
+    "files": 47,
+    "total_words": 137983,
+    "total_lemmas": 5578,
+    "alt_tagged_words": 60,
+    "total_bytes": 4430735,
+    "total_gz_bytes": 795795
   }
 }
