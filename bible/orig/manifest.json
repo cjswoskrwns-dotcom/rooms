@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "stage": "NT",
+  "stage": "NT+OT",
   "text_base": "STEPBible TAGNT (NA27/28 / SBLGNT filter; excludes TR-only K and Other-only O rows)",
   "attribution": "원어 자료: STEPBible.org, Tyndale House Cambridge, CC BY 4.0",
   "links": {
@@ -845,5 +845,723 @@
     "alt_tagged_words": 60,
     "total_bytes": 4430735,
     "total_gz_bytes": 795795
+  },
+  "ot": {
+    "text_base": "STEPBible TAHOT (Masoretic BHS L+Q+R+V; excludes 152 LXX retroversion X words and 14 empty Q(K) rows; splits 27 two-word // rows)",
+    "counts": {
+      "books": 39,
+      "book_files": 51,
+      "chapters": 929,
+      "verses": 23145,
+      "psalm_titles": 116,
+      "verse_slots": 23261,
+      "raw_tahot_rows": 305482,
+      "words": 305509,
+      "hebrew_words": 300683,
+      "aramaic_words": 4826,
+      "ketiv_noted_words": 1296,
+      "lemmas": 11426,
+      "morphs": 3050,
+      "bhs_shifted_verses": 2090
+    },
+    "files": {
+      "lemmas": "lemmas_ot.json",
+      "lemmas_bytes": 1816784,
+      "lemmas_gz_bytes": 451099,
+      "morph": "morph_ot.json",
+      "morph_bytes": 292530,
+      "morph_gz_bytes": 23601,
+      "books_total_bytes": 23455781,
+      "books_total_gz_bytes": 5563180
+    },
+    "versification": {
+      "scheme": "Korean/ESV primary ref; BHS Hebrew ref stored per chapter in 'h' map; Psalm superscriptions in verse '0'",
+      "bhs_shifted_books": 27,
+      "bhs_shifted_chapters": 180,
+      "bhs_shifted_verses": 2090,
+      "boundary_notes": {
+        "Num.26.1": "절 구분 안내: BHS 히브리어 25:19(염병 후에)와 26:1이 한글/ESV 26:1로 합쳐져 있습니다.",
+        "1Sa.20.42": "절 구분 안내: 일부 번역본/BHS는 20:42 끝부분('일어나 떠나고 요나단은 성읍으로 들어가니라')을 21:1로 구분합니다.",
+        "1Sa.21.1": "절 구분 안내: BHS 21:1은 한글/ESV 20:42 끝부분이며, 한글/ESV 21:1은 BHS 21:2에 해당합니다.",
+        "1Ki.18.33": "절 구분 안내: BHS와 한글/ESV 간 18:33-34 경계 단어 구분이 미세하게 다릅니다.",
+        "1Ki.20.2": "절 구분 안내: 개역개정/ESV와 새번역/BHS 간 20:2-3 절 경계('그에게 이르기를')가 1~2단어 다르게 나뉩니다.",
+        "1Ki.20.3": "절 구분 안내: 개역개정/ESV와 새번역/BHS 간 20:2-3 절 경계('그에게 이르기를')가 1~2단어 다르게 나뉩니다.",
+        "1Ki.22.21": "절 구분 안내: 개역개정/ESV와 새번역/BHS 간 22:21-22 절 경계('여호와께서 그에게 이르시되')가 1~2단어 다르게 나뉩니다.",
+        "1Ki.22.22": "절 구분 안내: 개역개정/ESV와 새번역/BHS 간 22:21-22 절 경계('여호와께서 그에게 이르시되')가 1~2단어 다르게 나뉩니다.",
+        "1Ki.22.42": "절 구분 안내: 일부 본문(BHS/LXX)과 한글/ESV 간 22:42-43 경계 구분 차이가 있습니다.",
+        "1Ki.22.43": "절 구분 안내: 일부 본문(BHS/LXX)과 한글/ESV 간 22:42-43 경계 구분 차이가 있습니다.",
+        "1Ch.12.3": "절 구분 안내: BHS 12:4가 한글/ESV 12:3 끝부분과 12:4에 걸쳐 나뉩니다.",
+        "1Ch.12.4": "절 구분 안내: BHS 12:4-5와 한글/ESV 12:3-4 경계가 미세하게 다릅니다.",
+        "Isa.64.1": "절 구분 안내: BHS 63:19 후반부가 한글/ESV 64:1에 해당합니다."
+      }
+    },
+    "books": {
+      "Gen": {
+        "ko": "창세기",
+        "short": "창",
+        "chapters": 50,
+        "verses": 1533,
+        "titles": 0,
+        "words": 20613,
+        "bhs_shifted": 33,
+        "bytes": 1539784,
+        "gz_bytes": 337665
+      },
+      "Exo": {
+        "ko": "출애굽기",
+        "short": "출",
+        "chapters": 40,
+        "verses": 1213,
+        "titles": 0,
+        "words": 16714,
+        "bhs_shifted": 63,
+        "bytes": 1271923,
+        "gz_bytes": 264189
+      },
+      "Lev": {
+        "ko": "레위기",
+        "short": "레",
+        "chapters": 27,
+        "verses": 859,
+        "titles": 0,
+        "words": 11950,
+        "bhs_shifted": 30,
+        "bytes": 910486,
+        "gz_bytes": 164299
+      },
+      "Num": {
+        "ko": "민수기",
+        "short": "민",
+        "chapters": 36,
+        "verses": 1288,
+        "titles": 0,
+        "words": 16413,
+        "bhs_shifted": 46,
+        "bytes": 1257283,
+        "gz_bytes": 240032
+      },
+      "Deu": {
+        "ko": "신명기",
+        "short": "신",
+        "chapters": 34,
+        "verses": 959,
+        "titles": 0,
+        "words": 14295,
+        "bhs_shifted": 74,
+        "bytes": 1107379,
+        "gz_bytes": 253374
+      },
+      "Jos": {
+        "ko": "여호수아",
+        "short": "수",
+        "chapters": 24,
+        "verses": 658,
+        "titles": 0,
+        "words": 10051,
+        "bhs_shifted": 0,
+        "bytes": 772437,
+        "gz_bytes": 158731
+      },
+      "Jdg": {
+        "ko": "사사기",
+        "short": "삿",
+        "chapters": 21,
+        "verses": 618,
+        "titles": 0,
+        "words": 9885,
+        "bhs_shifted": 0,
+        "bytes": 754252,
+        "gz_bytes": 167816
+      },
+      "Rut": {
+        "ko": "룻기",
+        "short": "룻",
+        "chapters": 4,
+        "verses": 85,
+        "titles": 0,
+        "words": 1295,
+        "bhs_shifted": 0,
+        "bytes": 98354,
+        "gz_bytes": 24764
+      },
+      "1Sa": {
+        "ko": "사무엘상",
+        "short": "삼상",
+        "chapters": 31,
+        "verses": 810,
+        "titles": 0,
+        "words": 13262,
+        "bhs_shifted": 39,
+        "bytes": 1005613,
+        "gz_bytes": 231351
+      },
+      "2Sa": {
+        "ko": "사무엘하",
+        "short": "삼하",
+        "chapters": 24,
+        "verses": 695,
+        "titles": 0,
+        "words": 11041,
+        "bhs_shifted": 44,
+        "bytes": 828721,
+        "gz_bytes": 193270
+      },
+      "1Ki": {
+        "ko": "열왕기상",
+        "short": "왕상",
+        "chapters": 22,
+        "verses": 816,
+        "titles": 0,
+        "words": 13140,
+        "bhs_shifted": 46,
+        "bytes": 993679,
+        "gz_bytes": 211786
+      },
+      "2Ki": {
+        "ko": "열왕기하",
+        "short": "왕하",
+        "chapters": 25,
+        "verses": 719,
+        "titles": 0,
+        "words": 12282,
+        "bhs_shifted": 22,
+        "bytes": 933348,
+        "gz_bytes": 200253
+      },
+      "1Ch": {
+        "ko": "역대상",
+        "short": "대상",
+        "chapters": 29,
+        "verses": 942,
+        "titles": 0,
+        "words": 10747,
+        "bhs_shifted": 118,
+        "bytes": 831374,
+        "gz_bytes": 195535
+      },
+      "2Ch": {
+        "ko": "역대하",
+        "short": "대하",
+        "chapters": 36,
+        "verses": 822,
+        "titles": 0,
+        "words": 13311,
+        "bhs_shifted": 33,
+        "bytes": 1044552,
+        "gz_bytes": 243922
+      },
+      "Ezr": {
+        "ko": "에스라",
+        "short": "스",
+        "chapters": 10,
+        "verses": 280,
+        "titles": 0,
+        "words": 3753,
+        "bhs_shifted": 0,
+        "bytes": 294132,
+        "gz_bytes": 71352
+      },
+      "Neh": {
+        "ko": "느헤미야",
+        "short": "느",
+        "chapters": 13,
+        "verses": 406,
+        "titles": 0,
+        "words": 5320,
+        "bhs_shifted": 69,
+        "bytes": 419733,
+        "gz_bytes": 103515
+      },
+      "Est": {
+        "ko": "에스더",
+        "short": "에",
+        "chapters": 10,
+        "verses": 167,
+        "titles": 0,
+        "words": 3045,
+        "bhs_shifted": 0,
+        "bytes": 233083,
+        "gz_bytes": 50792
+      },
+      "Job": {
+        "ko": "욥기",
+        "short": "욥",
+        "chapters": 42,
+        "verses": 1070,
+        "titles": 0,
+        "words": 8343,
+        "bhs_shifted": 34,
+        "bytes": 633558,
+        "gz_bytes": 195393
+      },
+      "Psa": {
+        "ko": "시편",
+        "short": "시",
+        "chapters": 150,
+        "verses": 2461,
+        "titles": 116,
+        "words": 19585,
+        "bhs_shifted": 1104,
+        "bytes": 1563976,
+        "gz_bytes": 449641
+      },
+      "Pro": {
+        "ko": "잠언",
+        "short": "잠",
+        "chapters": 31,
+        "verses": 915,
+        "titles": 0,
+        "words": 6915,
+        "bhs_shifted": 0,
+        "bytes": 529693,
+        "gz_bytes": 155678
+      },
+      "Ecc": {
+        "ko": "전도서",
+        "short": "전",
+        "chapters": 12,
+        "verses": 222,
+        "titles": 0,
+        "words": 2987,
+        "bhs_shifted": 20,
+        "bytes": 217814,
+        "gz_bytes": 53857
+      },
+      "Sng": {
+        "ko": "아가",
+        "short": "아",
+        "chapters": 8,
+        "verses": 117,
+        "titles": 0,
+        "words": 1250,
+        "bhs_shifted": 14,
+        "bytes": 98616,
+        "gz_bytes": 29665
+      },
+      "Isa": {
+        "ko": "이사야",
+        "short": "사",
+        "chapters": 66,
+        "verses": 1292,
+        "titles": 0,
+        "words": 16932,
+        "bhs_shifted": 33,
+        "bytes": 1310617,
+        "gz_bytes": 382381
+      },
+      "Jer": {
+        "ko": "예레미야",
+        "short": "렘",
+        "chapters": 52,
+        "verses": 1364,
+        "titles": 0,
+        "words": 21836,
+        "bhs_shifted": 26,
+        "bytes": 1661399,
+        "gz_bytes": 403142
+      },
+      "Lam": {
+        "ko": "예레미야애가",
+        "short": "애",
+        "chapters": 5,
+        "verses": 154,
+        "titles": 0,
+        "words": 1540,
+        "bhs_shifted": 0,
+        "bytes": 119394,
+        "gz_bytes": 36951
+      },
+      "Ezk": {
+        "ko": "에스겔",
+        "short": "겔",
+        "chapters": 48,
+        "verses": 1273,
+        "titles": 0,
+        "words": 18730,
+        "bhs_shifted": 37,
+        "bytes": 1457738,
+        "gz_bytes": 320567
+      },
+      "Dan": {
+        "ko": "다니엘",
+        "short": "단",
+        "chapters": 12,
+        "verses": 357,
+        "titles": 0,
+        "words": 5919,
+        "bhs_shifted": 66,
+        "bytes": 461143,
+        "gz_bytes": 110291
+      },
+      "Hos": {
+        "ko": "호세아",
+        "short": "호",
+        "chapters": 14,
+        "verses": 197,
+        "titles": 0,
+        "words": 2381,
+        "bhs_shifted": 50,
+        "bytes": 183626,
+        "gz_bytes": 53479
+      },
+      "Jol": {
+        "ko": "요엘",
+        "short": "욜",
+        "chapters": 3,
+        "verses": 73,
+        "titles": 0,
+        "words": 957,
+        "bhs_shifted": 26,
+        "bytes": 74505,
+        "gz_bytes": 22111
+      },
+      "Amo": {
+        "ko": "아모스",
+        "short": "암",
+        "chapters": 9,
+        "verses": 146,
+        "titles": 0,
+        "words": 2042,
+        "bhs_shifted": 0,
+        "bytes": 155570,
+        "gz_bytes": 41767
+      },
+      "Oba": {
+        "ko": "오바댜",
+        "short": "옵",
+        "chapters": 1,
+        "verses": 21,
+        "titles": 0,
+        "words": 291,
+        "bhs_shifted": 0,
+        "bytes": 22234,
+        "gz_bytes": 7648
+      },
+      "Jon": {
+        "ko": "요나",
+        "short": "욘",
+        "chapters": 4,
+        "verses": 48,
+        "titles": 0,
+        "words": 688,
+        "bhs_shifted": 11,
+        "bytes": 52237,
+        "gz_bytes": 14192
+      },
+      "Mic": {
+        "ko": "미가",
+        "short": "미",
+        "chapters": 7,
+        "verses": 105,
+        "titles": 0,
+        "words": 1396,
+        "bhs_shifted": 15,
+        "bytes": 108878,
+        "gz_bytes": 34340
+      },
+      "Nam": {
+        "ko": "나훔",
+        "short": "나",
+        "chapters": 3,
+        "verses": 47,
+        "titles": 0,
+        "words": 558,
+        "bhs_shifted": 14,
+        "bytes": 44345,
+        "gz_bytes": 15979
+      },
+      "Hab": {
+        "ko": "하박국",
+        "short": "합",
+        "chapters": 3,
+        "verses": 56,
+        "titles": 0,
+        "words": 671,
+        "bhs_shifted": 0,
+        "bytes": 51287,
+        "gz_bytes": 17925
+      },
+      "Zep": {
+        "ko": "스바냐",
+        "short": "습",
+        "chapters": 3,
+        "verses": 53,
+        "titles": 0,
+        "words": 767,
+        "bhs_shifted": 0,
+        "bytes": 58994,
+        "gz_bytes": 17661
+      },
+      "Hag": {
+        "ko": "학개",
+        "short": "학",
+        "chapters": 2,
+        "verses": 38,
+        "titles": 0,
+        "words": 600,
+        "bhs_shifted": 0,
+        "bytes": 45670,
+        "gz_bytes": 10676
+      },
+      "Zec": {
+        "ko": "스가랴",
+        "short": "슥",
+        "chapters": 14,
+        "verses": 211,
+        "titles": 0,
+        "words": 3128,
+        "bhs_shifted": 17,
+        "bytes": 240990,
+        "gz_bytes": 58220
+      },
+      "Mal": {
+        "ko": "말라기",
+        "short": "말",
+        "chapters": 4,
+        "verses": 55,
+        "titles": 0,
+        "words": 876,
+        "bhs_shifted": 6,
+        "bytes": 67364,
+        "gz_bytes": 18970
+      }
+    },
+    "chunks": {
+      "Gen": [
+        {
+          "file": "Gen_1.json",
+          "from": 1,
+          "to": 25,
+          "bytes": 682324,
+          "gz_bytes": 145275
+        },
+        {
+          "file": "Gen_2.json",
+          "from": 26,
+          "to": 50,
+          "bytes": 857460,
+          "gz_bytes": 192390
+        }
+      ],
+      "Exo": [
+        {
+          "file": "Exo_1.json",
+          "from": 1,
+          "to": 20,
+          "bytes": 599059,
+          "gz_bytes": 129702
+        },
+        {
+          "file": "Exo_2.json",
+          "from": 21,
+          "to": 40,
+          "bytes": 672864,
+          "gz_bytes": 134487
+        }
+      ],
+      "Num": [
+        {
+          "file": "Num_1.json",
+          "from": 1,
+          "to": 18,
+          "bytes": 678404,
+          "gz_bytes": 125103
+        },
+        {
+          "file": "Num_2.json",
+          "from": 19,
+          "to": 36,
+          "bytes": 578879,
+          "gz_bytes": 114929
+        }
+      ],
+      "Deu": [
+        {
+          "file": "Deu_1.json",
+          "from": 1,
+          "to": 17,
+          "bytes": 586196,
+          "gz_bytes": 129021
+        },
+        {
+          "file": "Deu_2.json",
+          "from": 18,
+          "to": 34,
+          "bytes": 521183,
+          "gz_bytes": 124353
+        }
+      ],
+      "1Sa": [
+        {
+          "file": "1Sa_1.json",
+          "from": 1,
+          "to": 15,
+          "bytes": 469537,
+          "gz_bytes": 108654
+        },
+        {
+          "file": "1Sa_2.json",
+          "from": 16,
+          "to": 31,
+          "bytes": 536076,
+          "gz_bytes": 122697
+        }
+      ],
+      "1Ki": [
+        {
+          "file": "1Ki_1.json",
+          "from": 1,
+          "to": 11,
+          "bytes": 520876,
+          "gz_bytes": 114407
+        },
+        {
+          "file": "1Ki_2.json",
+          "from": 12,
+          "to": 22,
+          "bytes": 472803,
+          "gz_bytes": 97379
+        }
+      ],
+      "2Ch": [
+        {
+          "file": "2Ch_1.json",
+          "from": 1,
+          "to": 18,
+          "bytes": 468494,
+          "gz_bytes": 108563
+        },
+        {
+          "file": "2Ch_2.json",
+          "from": 19,
+          "to": 36,
+          "bytes": 576058,
+          "gz_bytes": 135359
+        }
+      ],
+      "Psa": [
+        {
+          "file": "Psa_1.json",
+          "from": 1,
+          "to": 50,
+          "bytes": 513140,
+          "gz_bytes": 150243
+        },
+        {
+          "file": "Psa_2.json",
+          "from": 51,
+          "to": 100,
+          "bytes": 535100,
+          "gz_bytes": 158545
+        },
+        {
+          "file": "Psa_3.json",
+          "from": 101,
+          "to": 150,
+          "bytes": 515736,
+          "gz_bytes": 140853
+        }
+      ],
+      "Isa": [
+        {
+          "file": "Isa_1.json",
+          "from": 1,
+          "to": 33,
+          "bytes": 628053,
+          "gz_bytes": 186402
+        },
+        {
+          "file": "Isa_2.json",
+          "from": 34,
+          "to": 66,
+          "bytes": 682564,
+          "gz_bytes": 195979
+        }
+      ],
+      "Jer": [
+        {
+          "file": "Jer_1.json",
+          "from": 1,
+          "to": 27,
+          "bytes": 790335,
+          "gz_bytes": 203489
+        },
+        {
+          "file": "Jer_2.json",
+          "from": 28,
+          "to": 52,
+          "bytes": 871064,
+          "gz_bytes": 199653
+        }
+      ],
+      "Ezk": [
+        {
+          "file": "Ezk_1.json",
+          "from": 1,
+          "to": 24,
+          "bytes": 696403,
+          "gz_bytes": 159211
+        },
+        {
+          "file": "Ezk_2.json",
+          "from": 25,
+          "to": 48,
+          "bytes": 761335,
+          "gz_bytes": 161356
+        }
+      ]
+    },
+    "occ": {
+      "version": 1,
+      "dir": "occ_ot",
+      "prefix": "h",
+      "bucket_size": 200,
+      "ext_threshold": 8800,
+      "heavy_threshold": 1000,
+      "heavy": [
+        "H0001G",
+        "H0376G",
+        "H0413",
+        "H0430G",
+        "H0559",
+        "H0776G",
+        "H0834A",
+        "H0853",
+        "H0935G",
+        "H1121A",
+        "H1121G",
+        "H1696G",
+        "H1732",
+        "H1931",
+        "H1961",
+        "H2088",
+        "H3068G",
+        "H3117G",
+        "H3427",
+        "H3478",
+        "H3588A",
+        "H3605",
+        "H3808",
+        "H4428G",
+        "H4480A",
+        "H5414G",
+        "H5704",
+        "H5892B",
+        "H5921A",
+        "H5971A",
+        "H6213A",
+        "H6440G",
+        "H7200G",
+        "H9033",
+        "H9038"
+      ],
+      "files": 80,
+      "total_words": 305509,
+      "bhs_tagged_words": 21976,
+      "total_lemmas": 11426,
+      "total_bytes": 12592774,
+      "total_gz_bytes": 2052674,
+      "multi_sense_count": 932
+    }
   }
 }
